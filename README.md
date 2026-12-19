@@ -60,7 +60,7 @@ build. learn. race. repeat.
 
 ### Spotify
 
-[![Connect Spotify Live](https://img.shields.io/badge/Spotify-Connect%20Now%20Playing-1DB954?style=for-the-badge&logo=spotify&logoColor=white)](https://spotify-github-profile.kittinanx.com/api/login)
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31qjzh73lzhu4sedidhxvywr2bze&cover_image=true&theme=default&show_offline=false&background_color=fa0000&interchange=true&profanity=true&hide_remaster=false&bar_color_cover=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=31qjzh73lzhu4sedidhxvywr2bze&redirect=true)
 
 ### Community chess
 
