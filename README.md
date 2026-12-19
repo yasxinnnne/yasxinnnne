@@ -1,4 +1,4 @@
-# Hey there 👋
+﻿# Hey there 👋
 
 ## Call me Y$N.
 
@@ -8,7 +8,7 @@
 
 > Building things, breaking things, learning everything in between.
 
-I'm Yassine, a computer science student from Morocco 🇲🇦. I enjoy programming, creative web projects, and Formula 1.
+I'm Yassine, a computer science student from Morocco. I enjoy programming, creative web projects
 
 ### Currently exploring
 
@@ -25,3 +25,4 @@ I'm Yassine, a computer science student from Morocco 🇲🇦. I enjoy programmi
 [![My website](https://img.shields.io/badge/Portfolio-Y%24N-101827?style=flat-square&logo=vercel&logoColor=white)](https://yasxinnnne.vercel.app)
 
 *Still learning. Always building.*
+
