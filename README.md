@@ -31,7 +31,7 @@ $ interests
 computer science / creative web / Formula 1
 
 $ mission
-build. learn. race. repeat.
+build. learn. repeat.
 ```
 
 ### GitHub activity
@@ -54,16 +54,7 @@ build. learn. race. repeat.
 
 <img src="https://raw.githubusercontent.com/yasxinnnne/yasxinnnne/output/github-contribution-grid-snake-dark.svg" alt="Snake contribution animation" width="100%" />
 
-### GitHub City 3D
-
-<img src="profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution city" width="100%" />
 
 ### Spotify
 
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31qjzh73lzhu4sedidhxvywr2bze&cover_image=true&theme=default&show_offline=false&background_color=fa0000&interchange=true&profanity=true&hide_remaster=false&bar_color_cover=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=31qjzh73lzhu4sedidhxvywr2bze&redirect=true)
-
-### Community chess
-
-<img src="chess.svg" alt="Community chess board" width="100%" />
-
-[Play a move](https://github.com/yasxinnnne/yasxinnnne/issues/new?title=Chess%3A%20e2e4) — enter a legal move in UCI format (for example `e2e4`). White and black alternate.
