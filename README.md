@@ -17,7 +17,26 @@ I'm Yassine, a computer science student from Morocco. I enjoy programming, creat
 ![Linux](https://img.shields.io/badge/Linux-101827?style=flat-square&logo=linux&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-101827?style=flat-square&logo=git&logoColor=f08080)
 
+### Race control
+
+<img src="telemetry.svg" alt="Animated LH44 developer telemetry" width="100%" />
+
+### Terminal
+
+```text
+$ whoami
+yasxinnnne
+
+$ interests
+computer science / creative web / Formula 1
+
+$ mission
+build. learn. race. repeat.
+```
+
 ### GitHub activity
+
+[![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=yasxinnnne&bg_color=0b101a&color=ff344b&line=ff344b&point=ffffff&hide_border=true)](https://github.com/yasxinnnne)
 
 [![GitHub streak](https://streak-stats.demolab.com?user=yasxinnnne&theme=tokyonight&hide_border=true)](https://github.com/yasxinnnne)
 
@@ -25,4 +44,12 @@ I'm Yassine, a computer science student from Morocco. I enjoy programming, creat
 
 *Still learning. Always building.*
 
+### Contribution arcade
 
+**Pac-Man**
+
+<img src="https://raw.githubusercontent.com/yasxinnnne/yasxinnnne/output/pacman-contribution-graph-dark.svg" alt="Pac-Man contribution animation" width="100%" />
+
+**Snake**
+
+<img src="https://raw.githubusercontent.com/yasxinnnne/yasxinnnne/output/github-contribution-grid-snake-dark.svg" alt="Snake contribution animation" width="100%" />
