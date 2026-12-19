@@ -53,3 +53,17 @@ build. learn. race. repeat.
 **Snake**
 
 <img src="https://raw.githubusercontent.com/yasxinnnne/yasxinnnne/output/github-contribution-grid-snake-dark.svg" alt="Snake contribution animation" width="100%" />
+
+### GitHub City 3D
+
+<img src="profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution city" width="100%" />
+
+### Spotify
+
+[![Connect Spotify Live](https://img.shields.io/badge/Spotify-Connect%20Now%20Playing-1DB954?style=for-the-badge&logo=spotify&logoColor=white)](https://spotify-github-profile.kittinanx.com/api/login)
+
+### Community chess
+
+<img src="chess.svg" alt="Community chess board" width="100%" />
+
+[Play a move](https://github.com/yasxinnnne/yasxinnnne/issues/new?title=Chess%3A%20e2e4) — enter a legal move in UCI format (for example `e2e4`). White and black alternate.
