@@ -1,6 +1,5 @@
-﻿# Hey there 👋
+﻿# Y$N
 
-## Call me Y$N.
 
 <p align="center">
   <img src="banner.svg" alt="Y$N — pixel art coding room" width="100%" />
@@ -25,4 +24,5 @@ I'm Yassine, a computer science student from Morocco. I enjoy programming, creat
 [![My website](https://img.shields.io/badge/Portfolio-Y%24N-101827?style=flat-square&logo=vercel&logoColor=white)](https://yasxinnnne.vercel.app)
 
 *Still learning. Always building.*
+
 
