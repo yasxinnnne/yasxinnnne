@@ -20,7 +20,7 @@ I'm Yassine, a computer science student from Morocco. I enjoy programming, creat
 ![CSS3](https://img.shields.io/badge/CSS3-101827?style=flat-square&logo=css3&logoColor=1572b6)
 ![SQL](https://img.shields.io/badge/SQL-101827?style=flat-square&logo=postgresql&logoColor=9dc5ec)
 
-**Backend & data engineering**
+**Backend & data**
 
 ![Node.js](https://img.shields.io/badge/Node.js-101827?style=flat-square&logo=nodedotjs&logoColor=83cd29)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-101827?style=flat-square&logo=postgresql&logoColor=81b5f5)
@@ -38,17 +38,6 @@ I'm Yassine, a computer science student from Morocco. I enjoy programming, creat
 ![VS Code](https://img.shields.io/badge/VS%20Code-101827?style=flat-square&logo=visualstudiocode&logoColor=81b5f5)
 ![Vercel](https://img.shields.io/badge/Vercel-101827?style=flat-square&logo=vercel&logoColor=white)
 
-### Project experience — FIN NCHRI
-
-Building a Moroccan grocery price comparison and smart shopping platform.
-
-- Full-stack web development: responsive interfaces, Node.js catalogue API, product search, filtering and pagination.
-- Data engineering: Python ingestion scripts, Open Food Facts, barcode-based catalogue data, JSON/JSONL processing, DuckDB and SQLite.
-- Database development: local PostgreSQL schema for products, stores and offers; imported 13,007 product records.
-- Algorithmic optimization: Smart Basket and budget-aware shopping prototypes.
-- Deployment and development workflow: Git, GitHub, Vercel and feature testing.
-
-*Active project — the web prototype is deployed; production database integration and verified multi-store pricing are still in development.*
 
 ### Race control
 
