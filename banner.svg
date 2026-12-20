@@ -46,4 +46,14 @@
 <circle r="3.2" fill="#fff2f7" stroke="#ff365e" stroke-width="1.5" opacity=".9">
  <animateMotion dur="7s" repeatCount="indefinite" path="M1519 432 L1544 409 L1559 416 L1587 388 L1616 388 L1640 410 L1666 408 L1681 385 L1718 369 L1731 385 L1719 404 L1695 422 L1684 442 L1649 451 L1621 438 L1588 445 L1556 445 L1536 451 Z"/>
 </circle>
+
+<!-- 3ssila: sleeping kitten, derived from owner's kitten image; isolated pixel-art sprite -->
+<g id="sleeping-3ssila" transform="translate(1486 614)">
+ <title>3ssila sleeping peacefully beside the PC</title>
+ <ellipse cx="39" cy="-1" rx="38" ry="5" fill="#130b21" opacity=".6"/>
+ <g>
+  <image x="0" y="-52" width="78" height="52" image-rendering="pixelated" style="image-rendering:pixelated" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACcAAAAaCAMAAAADmbV0AAAASFBMVEUAAA6Reqeag7Ssk8qDa5NuV3iljcGiirx7ZImKcpxbSGVjS2l0XYFSQl1LN1A+KDs8KkG7ot0AAAAAAAAAAAAAAAAAAAAAAAD5Q9VMAAAAGHRSTlMA//////////////////////8AAAAAAAAZxwiVAAABbklEQVR42o2TjXIbIQyELZCQBPjavP/LZpfj4kunrSOPMYM+/bDCj8dfzOLxE5uh+gMMlNl7TAzceIt5gBvvuFZlBNL9l6s07Waj9+T+35i7mM1x/NIVVNurbcmgXnU7mojGOKb7dzAVDpvpbXNeEPq04t7aHYSqon1k22AhNxFdAAKuZctqpqlTqtcV7wSLZEopPPAbaCGtrmCkO001F1a9lWvsw4RdI5Oju5MLnC1D1g3q0MLumpNRYWGZgb3v5NfkTVgD8MlpCqaM/WoWv7I1VMHdWpFaqJ4BJddOkWi3UeCQWkp0aoJ1hVKkF9h4CSCon6HMYUb9luaasOs1oeWMadEQXlC7L65wi0/u903tIC36qpivpPVu570j0PHF1Q/0tyrWpkegaKAU2+IagZS3F5WrseM3KL0s12ua+rqvi3BR6wMJpk2jzVhTnV/vHYIlBwdB6CYzxsBEO+yPfx9uEtr7GPQ9j+eT3+37BOzLDM8iDhNwAAAAAElFTkSuQmCC"/>
+  <animateTransform attributeName="transform" type="scale" values="1 1;1 1.045;1 1" keyTimes="0;.5;1" calcMode="spline" keySplines=".42 0 .58 1;.42 0 .58 1" dur="3.8s" repeatCount="indefinite"/>
+ </g>
+</g>
 </svg>
