@@ -7,8 +7,6 @@
 
 > Building things, breaking things, learning everything in between.
 
-I'm Yassine, a computer science student from Morocco. I enjoy programming, creative web projects
-
 ### Tech stack
 
 **Languages & web**
